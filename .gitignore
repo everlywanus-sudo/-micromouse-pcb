@@ -26,3 +26,8 @@ gerbers/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Local PCB review report and generated previews
+/bloo-verification.html
+/bloo-placement.png
+/bloo-routed-top.png
